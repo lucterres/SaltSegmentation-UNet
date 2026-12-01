@@ -1,0 +1,22 @@
+medida,valor,observação,coluna_a,coluna_b
+n pares,487.0,,iou_base,iou_augmented
+máscaras vazias incluídas,0.0,escopo difere do protocolo (n = 800) se > 0 ou n < 800,iou_base,iou_augmented
+mediana iou_base,0.830252528,,iou_base,iou_augmented
+IQR iou_base,0.551894352,,iou_base,iou_augmented
+mediana iou_augmented,0.867505968,,iou_base,iou_augmented
+IQR iou_augmented,0.42376261949999994,,iou_base,iou_augmented
+mediana(d),0.005739093000000084,,iou_base,iou_augmented
+IC95% bootstrap mediana(d) — inf.,0.0024248960000000652,,iou_base,iou_augmented
+IC95% bootstrap mediana(d) — sup.,0.009105264999999974,,iou_base,iou_augmented
+Hodges-Lehmann,0.017610207749999968,,iou_base,iou_augmented
+ganho médio (p.p.),4.805950758110883,,iou_base,iou_augmented
+ganho mediano (p.p.),0.5739093000000084,meta do protocolo: ≥ 3 p.p.,iou_base,iou_augmented
+pares favoráveis,298.0,61.19%,iou_base,iou_augmented
+pares desfavoráveis,152.0,,iou_base,iou_augmented
+empates (d = 0),37.0,excluídos do ranqueamento,iou_base,iou_augmented
+Wilcoxon unilateral — W+,70464.0,H1: IoU(B) > IoU(A),iou_base,iou_augmented
+Wilcoxon unilateral — W−,31011.0,,iou_base,iou_augmented
+Wilcoxon unilateral — p-valor,4.4480744776702315e-13,rejeita H0,iou_base,iou_augmented
+r bisserial por postos,0.3887952697708795,moderado,iou_base,iou_augmented
+Shapiro-Wilk — p-valor,5.50708731795825e-25,rejeita normalidade,iou_base,iou_augmented
+assimetria de d (Fisher-Pearson),1.9401353060981505,assimétrica,iou_base,iou_augmented
